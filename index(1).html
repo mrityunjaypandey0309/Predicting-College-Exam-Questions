@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting College Exam Questions</title>
+<style>
+:root{--navy:#14213d;--blue:#3157d5;--pale:#eef2ff;--ink:#20283a;--muted:#64708a;--line:#e3e8f2}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f8fc;line-height:1.6}
+header{background:linear-gradient(120deg,#14213d,#3157d5);color:white;padding:54px 20px}
+.wrap{max-width:980px;margin:auto;padding:0 20px}.tag{display:inline-block;background:#ffffff22;border:1px solid #ffffff55;padding:5px 12px;border-radius:30px;font-size:13px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:18px 0}header p{max-width:680px;color:#e4eaff;font-size:18px}
+.byline{font-size:14px;color:#d7e0ff;margin-top:22px}
+nav{position:sticky;top:0;background:white;border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:18px;overflow:auto;padding-top:12px;padding-bottom:12px}
+nav a{white-space:nowrap;color:var(--blue);text-decoration:none;font-weight:700;font-size:14px}
+main{padding:32px 0 60px}.intro{font-size:18px;color:var(--muted);max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 5px 18px #17255408}
+.card h3{margin:0 0 8px;color:var(--navy)}.num{font-size:13px;font-weight:700;color:var(--blue);letter-spacing:.08em}
+section{scroll-margin-top:70px;margin:34px 0}.section-title{font-size:27px;color:var(--navy);margin:0 0 8px}
+li{margin:8px 0}.steps{counter-reset:step}.step{display:flex;gap:14px;align-items:flex-start;margin:14px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:16px}.step:before{counter-increment:step;content:counter(step,decimal-leading-zero);font-weight:800;color:var(--blue);font-size:20px}
+table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line)}th{background:var(--pale);color:var(--navy)}
+.note{background:#fff8e8;border-left:4px solid #e4a52a;padding:14px 16px;border-radius:8px;color:#59451c}
+footer{background:var(--navy);color:#dbe4ff;padding:28px 20px;text-align:center}
+button{border:0;background:var(--blue);color:white;border-radius:9px;padding:12px 16px;font-weight:700;cursor:pointer}
+@media(max-width:600px){header{padding:40px 0}th,td{padding:9px;font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">STUDENT PROJECT · EXAM PREPARATION</span>
+<h1>Predicting College<br>Exam Questions</h1>
+<p>A smart, ethical approach to exam preparation using syllabus coverage, previous papers and class emphasis.</p>
+<div class="byline">Presented by <strong>Mrityunjay Pandey</strong><br>B.Tech – CSIT | G.L. Bajaj Institute of Technology &amp; Management</div>
+</div></header>
+<nav><div class="wrap">
+<a href="#meaning">Overview</a><a href="#why">Benefits</a><a href="#method">Method</a><a href="#ai">AI Support</a><a href="#example">Example</a><a href="#responsible">Responsible Use</a>
+</div></nav>
+<main class="wrap">
+<section id="meaning"><h2 class="section-title">What does exam-question prediction mean?</h2>
+<p class="intro">It means estimating which topics or question types may be more likely to appear in an exam by studying evidence such as the syllabus, previous question papers and class emphasis. It supports study planning; it does not reveal the exact paper in advance.</p></section>
+<section id="why"><h2 class="section-title">Why is prediction useful?</h2><div class="grid">
+<div class="card"><div class="num">01 · ORGANISE</div><h3>Focused revision</h3><p>Makes revision more organised and focused when time is limited.</p></div>
+<div class="card"><div class="num">02 · IDENTIFY</div><h3>Recurring concepts</h3><p>Highlights concepts and question styles that appear repeatedly.</p></div>
+<div class="card"><div class="num">03 · PRACTISE</div><h3>Better preparation</h3><p>Encourages practice across different question formats.</p></div>
+<div class="card"><div class="num">04 · PLAN</div><h3>Clear study plan</h3><p>Reduces last-minute confusion and builds confidence alongside full syllabus study.</p></div>
+</div></section>
+<section><h2 class="section-title">Information needed for a good prediction</h2><ul>
+<li>Latest official syllabus and unit-wise course outcomes.</li><li>Previous 3–5 years of question papers, if available.</li><li>Assignments, tutorials, quizzes and class-test questions.</li><li>Topics repeatedly explained or highlighted by the teacher.</li><li>Exam pattern: marks, sections, question choices and duration.</li></ul></section>
+<section id="method"><h2 class="section-title">A simple step-by-step method</h2>
+<div class="step"><div><strong>Collect</strong><br>Gather the syllabus, notes and previous papers.</div></div>
+<div class="step"><div><strong>Organise</strong><br>Group questions by unit and topic.</div></div>
+<div class="step"><div><strong>Find patterns</strong><br>Notice repeated concepts and common question styles.</div></div>
+<div class="step"><div><strong>Prioritise</strong><br>Mark topics as high, medium or low revision priority.</div></div>
+<div class="step"><div><strong>Practise</strong><br>Solve sample questions and revise every unit.</div></div></section>
+<section id="ai"><h2 class="section-title">How AI can help</h2><div class="grid">
+<div class="card"><h3>Summarise</h3><p>Turn a syllabus unit into a list of key concepts.</p></div><div class="card"><h3>Compare papers</h3><p>Identify recurring topics across uploaded previous papers.</p></div><div class="card"><h3>Generate practice</h3><p>Create short-answer, long-answer and MCQ practice questions.</p></div><div class="card"><h3>Plan revision</h3><p>Build a revision timetable and explain difficult topics.</p></div>
+</div></section>
+<section id="example"><h2 class="section-title">Example: making a topic-priority list</h2>
+<table><thead><tr><th>Topic</th><th>Evidence from papers</th><th>Revision priority</th></tr></thead><tbody>
+<tr><td>Topic A</td><td>Appeared in 3 of 5 papers</td><td><strong>High</strong></td></tr><tr><td>Topic B</td><td>Appeared in 2 of 5 papers</td><td>Medium</td></tr><tr><td>Topic C</td><td>Not repeated, but in syllabus</td><td><strong>Must study</strong></td></tr><tr><td>Topic D</td><td>Frequently used in assignments</td><td>Medium</td></tr>
+</tbody></table><p class="note">This is an illustration only. Frequency does not guarantee that a topic will appear again.</p></section>
+<section id="responsible"><h2 class="section-title">Limitations and responsible use</h2><ul>
+<li>No method or AI tool can guarantee the exact exam questions.</li><li>Teachers may change the paper pattern or choose new topics.</li><li>Past frequency is useful evidence, but it is not certainty.</li><li>Do not rely only on predicted questions or leaked-paper claims.</li><li>Use predictions to guide revision—not to skip the syllabus.</li></ul>
+<h3>Practical revision strategy</h3><p>Understand the basics of every unit, practise high-priority topics and previous-paper questions, revise medium-priority topics, solve a sample paper, and review formulas, definitions and mistakes.</p>
+</section>
+<section><div class="card" style="text-align:center;background:#eef2ff"><h2 class="section-title">Predict topics wisely. Prepare concepts completely.</h2><p>Good preparation comes from understanding, practice and consistency—not guessing the paper.</p><strong>Thank You!</strong></div></section>
+</main>
+<footer>Predicting College Exam Questions · Student project by Mrityunjay Pandey</footer>
+</body></html>
